@@ -9,4 +9,4 @@
 | completed_at | DATETIME | DEFAULT NULL | 完了日時 |
 | deleted_at | DATETIME | DEFAULT NULL | 論理削除日時 |
 | createdAt | TIMESTAMP | DEFAULT CURRENT_TIMESTAMP | 作成日時(自動入力) |
-| updatedAt | TIMESTAMP | CURRENT_TIMESTAMP, ON UPDATE CURRENT_TIMESTAMP | 更新日時(自動入力) |
+| updatedAt | TIMESTAMP | DEFAULT CURRENT_TIMESTAMP, ON UPDATE CURRENT_TIMESTAMP | 更新日時(自動入力) |
